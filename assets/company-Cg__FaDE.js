@@ -1,0 +1,1 @@
+var e={founder:``,location:``,email:``};export{e as t};
